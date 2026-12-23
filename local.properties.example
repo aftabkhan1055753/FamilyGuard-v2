@@ -1,0 +1,3 @@
+# Rename to local.properties and set your Android SDK path (installed via Termux's sdkmanager
+# or pointed at an SDK you've placed on the device). Not committed to Git.
+sdk.dir=/data/data/com.termux/files/home/android-sdk

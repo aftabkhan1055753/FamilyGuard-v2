@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FamilyGuard Child</string>
+    <string name="monitoring_notice">Messages, screen, and location are monitored by your parent\'s FamilyGuard app. This notice cannot be hidden.</string>
+</resources>
